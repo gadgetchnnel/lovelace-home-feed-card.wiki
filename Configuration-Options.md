@@ -10,7 +10,7 @@ Single item entities are displayed as follows:
 * For sensors with a device_class of "timestamp" the message text is the entity name and the time is the state of the sensor.
 * For other single-valued entities the default message text is in the format "*entity name* @ *state*" (but can be customized by using the **content_template** option, see below) and the time is the last modified time of the entity.
 
-Each entity can be just an entity id or an **entity** object, allowing more customisation.
+Each entity can be just an entity id or an [**entity**](https://github.com/gadgetchnnel/lovelace-home-feed-card/wiki/Entity-Object-(Single-Item-Entities)) object, allowing more customisation.
 
 ### show_empty (optional, defaults to true)
 Whether to show the card if there are no items to show
