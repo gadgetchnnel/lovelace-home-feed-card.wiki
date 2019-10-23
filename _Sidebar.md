@@ -3,4 +3,4 @@
 
   [Configuration Options](https://github.com/gadgetchnnel/lovelace-home-feed-card/wiki/Configuration-Options)
 
-[Entity Object (Single Item Entities)]https://github.com/gadgetchnnel/lovelace-home-feed-card/wiki/Entity-Object-(Single-Item-Entities)
+    [Entity Object (Single Item Entities)](https://github.com/gadgetchnnel/lovelace-home-feed-card/wiki/Entity-Object-(Single-Item-Entities))
